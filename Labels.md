@@ -1,5 +1,3 @@
-# Labels
-
 | Name | Meaning |
 |:---- |:------- |
 | `bug` | Defect in Arata or any other part of the repository |
