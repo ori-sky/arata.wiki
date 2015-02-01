@@ -2,15 +2,15 @@
 
 | Name | Meaning |
 |:---- |:------- |
-| bug | A defect in Arata or a plugin |
-| enhancement | An improvement to Arata |
-| question | Issue is a question about Arata |
-| discussion | A meta-bug where discussion about features or policy is done |
-| help wanted | A place for new contributors to step in |
-| delegated | Resolution of this issue depends on resolution of another issue |
-| priority:high | Issue or PR is high priority |
-| priority:medium | Issue or PR is medium priority |
-| priority:low | Issue or PR is low priority |
-| duplicate | A bug matching this already exists |
-| invalid | Issue or Pull request doesn't make sense |
-| wontfix | Issue or PR is against project policy |
+| `bug` | Defect in Arata or any other part of the repository |
+| `enhancement` | Improvement to Arata or any other part of the repository |
+| `question` | Question about Arata or any other part of the repository |
+| `discussion` | Discussion thread for features, policy, behaviour, or otherwise |
+| `help wanted` | Assistance required for issue to be resolved |
+| `delegated` | Resolution passed off to another issue |
+| `priority:high` | High priority - takes precedence over `priority:medium` |
+| `priority:medium` | Medium priority - takes precedence over `priority:low` |
+| `priority:low` | Low priority |
+| `duplicate` | Duplicate of another issue |
+| `invalid` | Does not match project direction or does not make sense |
+| `wontfix` | Will not be fixed |
